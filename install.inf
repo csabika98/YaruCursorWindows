@@ -11,7 +11,7 @@ AddReg    = Scheme.Reg,Wreg
 Scheme.Cur = 25,"%CUR_DIR%" ; 25 = C:\Windows\Cursors
 
 [Scheme.Reg]
-HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%25%\%CUR_DIR%\%pointer%,%25%\%CUR_DIR%\%help%,%25%\%CUR_DIR%\%work%,%25%\%CUR_DIR%\%busy%,%25%\%CUR_DIR%\%cross%,%25%\%CUR_DIR%\%text%,%25%\%CUR_DIR%\%link%,%25%\%CUR_DIR%\%unavail%,%25%\%CUR_DIR%\%vert%,%25%\%CUR_DIR%\%horz%,%25%\%CUR_DIR%\%dgn1%,%25%\%CUR_DIR%\%dgn2%,%25%\%CUR_DIR%\%move%,%25%\%CUR_DIR%\%up%,,,,,"
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%25%\%CUR_DIR%\%pointer%,%25%\%CUR_DIR%\%help%,%25%\%CUR_DIR%\%work%,%25%\%CUR_DIR%\%busy%,%25%\%CUR_DIR%\%cross%,%25%\%CUR_DIR%\%text%,%25%\%CUR_DIR%\%pen%,%25%\%CUR_DIR%\%unavail%,%25%\%CUR_DIR%\%vert%,%25%\%CUR_DIR%\%horz%,%25%\%CUR_DIR%\%dgn1%,%25%\%CUR_DIR%\%dgn2%,%25%\%CUR_DIR%\%move%,%25%\%CUR_DIR%\%up%,%25%\%CUR_DIR%\%link%,,,,"
 
 [Wreg]
 HKCU,"Control Panel\Cursors",,0x00020000,"%SCHEME_NAME%"
